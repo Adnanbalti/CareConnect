@@ -1,0 +1,36 @@
+{
+  "name": "donation-flow-tests",
+  "version": "1.0.0",
+  "description": "Comprehensive test suite for Zero Food Waste donation flows",
+  "main": "test_donation_flows.js",
+  "scripts": {
+    "test:all": "node test_donation_flows.js",
+    "test:self": "node test_individual_delivery_types.js self",
+    "test:volunteer": "node test_individual_delivery_types.js volunteer",
+    "test:paid": "node test_individual_delivery_types.js paid",
+    "test:admin": "node test_individual_delivery_types.js admin",
+    "test:payment": "node test_individual_delivery_types.js payment",
+    "test:offers": "node test_individual_delivery_types.js offers",
+    "test:individual": "node test_individual_delivery_types.js all",
+    "test:verification": "node test_delivery_verification.js verification",
+    "test:management": "node test_delivery_verification.js management",
+    "test:volunteer-verification": "node test_delivery_verification.js volunteer",
+    "test:paid-verification": "node test_delivery_verification.js paid",
+    "test:verification-all": "node test_delivery_verification.js all",
+    "test:complete": "npm run test:all && npm run test:individual && npm run test:verification-all"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "form-data": "^4.0.4"
+  },
+  "keywords": [
+    "testing",
+    "donation",
+    "delivery",
+    "volunteer",
+    "paid-delivery",
+    "self-delivery"
+  ],
+  "author": "Zero Food Waste Team",
+  "license": "MIT"
+}

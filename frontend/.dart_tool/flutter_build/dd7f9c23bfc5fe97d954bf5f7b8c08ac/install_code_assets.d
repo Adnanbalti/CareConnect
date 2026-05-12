@@ -1,0 +1,1 @@
+ C:\\Users\\Pc\\OneDrive\\Desktop\\zerofoodwaste\\frontend\\.dart_tool\\flutter_build\\dd7f9c23bfc5fe97d954bf5f7b8c08ac\\native_assets.json: 
